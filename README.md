@@ -1,7 +1,6 @@
 # Nombre del Proyecto
 
-Breve descripción de qué hace este proyecto, qué problema resuelve y para quién está pensado.
-
+Breve descripción de qué hace este proyecto. Este proyecto esta hecho en JavaScript con mucho amor.
 ## Características
 
 - Característica principal 1
